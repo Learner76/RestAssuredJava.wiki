@@ -1,6 +1,8 @@
 Welcome to the RestAssuredJava wiki!
 
 # **Dependency**
+
+
 Maven:
 <dependency>
       <groupId>io.rest-assured</groupId>
@@ -9,7 +11,7 @@ Maven:
       <scope>test</scope>
 </dependency>
 
-_REST Assured includes JsonPath and XmlPath as transitive dependencies. NO need to add externally_
+_REST Assured includes JsonPath and XmlPath as transitive dependencies. N0 need to add externally_
 _Rest Assured has own jsonpath library.Note that this JsonPath implementation uses [Groovy's GPath](http://groovy-lang.org/processing-xml.html#_gpath) syntax and is not to be confused with Kalle Stenflo's [JsonPath](https://github.com/json-path/JsonPath) implementation._
 
 # JsonPath For Rest Assured
