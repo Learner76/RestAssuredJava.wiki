@@ -130,3 +130,19 @@ Instead use the method like this:
    List<String> filteredNames = JsonPath.from(json)
        .getList("findAll { it.age > 30 }.name");
    System.out.println(filteredNames);  // Prints the names of objects with age greater than 30
+
+##  Tare other interesting methods that we can use on collections in Groovy as well, for example:
+
+find – finds the first item matching a closure predicate
+collect – collect the return value of calling a closure on each item in a collection
+sum – Sum all the items in the collection
+max/min – returns the max/min values of the collection
+
+# Static imports
+
+In order to use REST assured effectively it's recommended to statically import methods from the following classes:
+
+io.restassured.RestAssured.*
+io.restassured.matcher.RestAssuredMatchers.*
+org.hamcrest.Matchers.*
+
