@@ -11,14 +11,17 @@ Maven:
       <scope>test</scope>
 </dependency>
 
-_REST Assured includes JsonPath and XmlPath as transitive dependencies. N0 need to add externally_
-_Rest Assured has own jsonpath library.Note that this JsonPath implementation uses [Groovy's GPath](http://groovy-lang.org/processing-xml.html#_gpath) syntax and is not to be confused with Kalle Stenflo's [JsonPath](https://github.com/json-path/JsonPath) implementation._
+_Rest Assured has own jsonpath library and rest assured includes JsonPath as transitive dependencies.so No need to add json path dependency explictly if you use maven to downlaod rest assured._
 
 # JsonPath For Rest Assured
+
 Package : io.restassured.path.json
 Class : JsonPath
 
+_Note that this JsonPath implementation uses [Groovy's GPath](http://groovy-lang.org/processing-xml.html#_gpath) syntax and is not to be confused with Kalle Stenflo's [JsonPath](https://github.com/json-path/JsonPath) implementation._
+
 E.g. given the following Object document:
+
 { "store": {
    "book": [
     { "category": "reference",
@@ -75,7 +78,7 @@ Instead use the method like this:
  String name = System.console().readLine();
  List<Map> books = with(Object).param("name", name).get("store.book.findAll { book -> book.author == name }");
 
-Another Example for CHAT GPT.
+## Another Example for CHAT GPT.
 
 1. Dot notation: Rest Assured allows you to extract values from JSON responses using dot notation. Here's an example:
 
@@ -104,7 +107,8 @@ Another Example for CHAT GPT.
        .then()
        .extract()
        .path("[0].name");
-   System.out.println(firstName);  // Accesses the name property of the first object in the array
+   System.out.println(firstName);  
+// Accesses the name property of the first object in the array
   
 3. Wildcards: Rest Assured does not provide built-in wildcard functionality like GPath or JSONPath. However, you can use alternative approaches such as converting the JSON response to a `List` and iterating over it. Here's an example:
    import io.restassured.RestAssured;
