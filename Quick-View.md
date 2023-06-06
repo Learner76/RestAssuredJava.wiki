@@ -53,7 +53,8 @@ E.g. given the following Object document:
     }
   }
  }
- 
+ `sxs`
+
 To get a list of all book categories:
  List<String> categories = with(Object).get("store.book.category");
  
